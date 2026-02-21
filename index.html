@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мій сайт</title>
+    <link rel=stylesheet href="style.css">
+</head>
+<body>
+    <div id="cat" class="cat">
+        <div class="cat-head">
+            <div class="cat-ears"></div>
+            <div class="cat-eyes"></div>
+            <div class="cat-mouth"></div>
+        </div>
+    </div>
+    
+    <div class="header">
+        <h1>Вітаю на сайті!</h1>
+        <button id="themeBtn" class="theme-btn">🌙 Темна тема</button>
+    </div>
+
+    <p>Це мій перший веб-сайт, створений за допомогою HTML.
+        Наразі тут є лише калькулятор та інші функції...
+    </p>
+    <p>Цей сайт був створений учнем 11 класу. У редакторі кодів "Visual studio code"</p>
+    
+    <div class="section">
+        <h2>Лічильник кліків</h2>
+        <button id="clickBtn" class="big-btn">Кнопка</button>
+        <p id="message"></p>
+    </div>
+
+    <div class="section">
+        <button id="openCalc" class="big-btn">📱 Відкрити калькулятор</button>
+    </div>
+
+    <div id="calculator" class="modal">
+        <div class="modal-content">
+            <span id="closeCalc" class="close">&times;</span>
+            <h2>Калькулятор</h2>
+            <input id="expression" type="text" placeholder="Введіть вираз (2+2+5)">
+            <div class="button-group">
+                <button id="calculate" class="calc-btn">Обчислити</button>
+                <button id="clearBtn" class="calc-btn">Очистити</button>
+                <button id="copyBtn" class="calc-btn">Копіювати</button>
+            </div>
+            <p id="result"></p>
+            <h3>Історія:</h3>
+            <div id="history" class="history-box"></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Конвертер одиниць</h2>
+        <div class="converter">
+            <input id="convertInput" type="number" placeholder="Введіть значення">
+            <select id="convertFrom">
+                <option value="m-km">Метри → Кілометри</option>
+                <option value="km-m">Кілометри → Метри</option>
+                <option value="c-f">Цельсій → Фаренгейт</option>
+                <option value="f-c">Фаренгейт → Цельсій</option>
+                <option value="kg-lb">Кілограми → Фунти</option>
+                <option value="lb-kg">Фунти → Кілограми</option>
+            </select>
+            <button id="convertBtn" class="big-btn">Конвертувати</button>
+            <p id="convertResult"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body> 
